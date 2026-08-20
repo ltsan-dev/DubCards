@@ -1,0 +1,30 @@
+{
+  "name": "express-starter",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node ./bin/www.cjs",
+    "test": "npm run test:backend && npm run test:frontend",
+    "test:frontend": "jest --selectProjects \"Web Frontend\"",
+    "test:backend": "node --experimental-vm-modules node_modules/jest/bin/jest.js --selectProjects \"Express Backend\"",
+    "test:coverage": "npm run test:frontend:coverage && npm run test:backend:coverage",
+    "test:frontend:coverage": "jest --selectProjects \"Web Frontend\" --coverage --coverageDirectory=coverage/frontend",
+    "test:backend:coverage": "node --experimental-vm-modules node_modules/jest/bin/jest.js --selectProjects \"Express Backend\" --coverage --coverageDirectory=coverage/backend"
+  },
+  "dependencies": {
+    "cookie-parser": "^1.0.0",
+    "debug": "~2.6.9",
+    "dotenv": "^17.3.1",
+    "express": "^4.21.0",
+    "express-session": "^1.19.0",
+    "jest-environment-jsdom": "^30.3.0",
+    "mongodb": "^7.1.0",
+    "mongoose": "^9.2.1",
+    "morgan": "^1.10.1",
+    "msal-node-wrapper": "github:afitz0/ms-identity-javascript-nodejs-tutorial-msal-node-v2-wrapper"
+  },
+  "devDependencies": {
+    "jest": "^30.3.0"
+  }
+}
