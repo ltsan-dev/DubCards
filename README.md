@@ -1,12 +1,9 @@
-# Project 1
+## DubCards by Diego Licea, Lance Santos, Josh Lee and Ryan Hoang.
 
-By Diego Licea, Lance Santos
+This project is an express and html/css/js app that allows users to play a UW themed card game.  
+Refactored, tested and report made by Lance Santos and Diego Licea.
 
-## Original Project:
-
-DubCards by Diego Licea, Lance Santos, Josh Lee and Ryan Hoang.
-
-This project is an express and html/css/js app that allows users to play a UW themed card game.
+This project was coded and presented in Winter 2026; analyzed and refactored in Spring 2026.
 
 # System Architecture Report
 
